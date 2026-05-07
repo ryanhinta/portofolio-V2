@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio – Fullstack Developer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet"/>
+</head>
+<body>
+    <link rel="stylesheet" href="hp.css">
+  <!-- Background decorations -->
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+
+  <!-- ============================================================
+       NAV
+  ============================================================ -->
+  <nav>
+    <!-- ✏️ Ganti teks logo di sini -->
+    <div class="nav-logo">AdryanDev<span>.</span>Fullstack Developer</div>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#hero"     class="nav-item">Home</a></li>
+      <li><a href="#about"    class="nav-item">About</a></li>
+      <li><a href="#skills"   class="nav-item">Skills</a></li>
+      <li><a href="#projects" class="nav-item">Projects</a></li>
+      <li><a href="#comments" class="nav-item">Komentar</a></li>
+      <li><a href="#contact"  class="nav-item">Kontak</a></li>
+    </ul>
+  </nav>
+
+  <!-- ============================================================
+       HERO
+  ============================================================ -->
+  <section id="hero">
+    <div class="hero-inner">
+      <div class="hero-content">
+        <div class="hero-badge">Available for Work</div>
+        <!-- ✏️ Ganti nama, role, dan deskripsi di bawah ini -->
+        <h1 class="hero-name">AdryanDev<br><span class="highlight">Fullstack Developer</span></h1>
+        <p class="hero-role">Fullstack Developer · UI Enthusiast</p>
+        <p class="hero-desc">
+          Saya membangun aplikasi web yang fungsional, cepat, dan estetik —
+          dari backend yang solid hingga antarmuka yang intuitif.
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">Lihat Projects →</a>
+          <a href="#contact" class="btn btn-outline">Hubungi Saya</a>
+        </div>
+      </div>
+      <!-- ✏️ Untuk menambah foto: hapus ::after di CSS, lalu taruh <img> di dalam div ini -->
+      <div class="hero-avatar">
+        <div class="avatar-ring">
+            <img src="pp1.png" alt="">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       ABOUT
+  ============================================================ -->
+  <section id="about">
+    <div class="about-grid fade-up">
+      <div class="about-text">
+        <p class="section-label">Tentang Saya</p>
+        <h2 class="section-title">Junior Fullstack<br>Developer</h2>
+        <!-- ✏️ Edit paragraf deskripsi diri di bawah ini -->
+        <p>
+          Saya adalah seorang Fullstack Developer yang berfokus pada pengembangan
+          aplikasi web modern. Saya gemar memecahkan masalah kompleks menjadi
+          solusi yang elegan dan user-friendly.
+        </p>
+        <p>
+          Dengan keahlian di sisi frontend maupun backend, saya dapat membawa
+          sebuah ide dari konsep hingga produk jadi yang bisa langsung digunakan.
+        </p>
+        <p>
+          <!-- ✏️ Edit kalimat ini sesuai kepribadianmu -->
+          Di luar coding, saya senang mengeksplorasi teknologi baru dan terus
+          belajar hal-hal yang dapat meningkatkan skill saya.
+        </p>
+      </div>
+      <div class="about-stats">
+        <!-- ✏️ Edit angka dan label statistik -->
+        <div class="stat-card">
+          <div class="num">0+</div>
+          <div class="label">Projects Selesai</div>
+        </div>
+       
+        <div class="stat-card">
+          <div class="num">∞</div>
+          <div class="label">Keinginan Belajar</div>
+        </div>
+        <div class="stat-card">
+          <div class="num">100%</div>
+          <div class="label">Komitmen</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SKILLS / TOOLS
+  ============================================================ -->
+  <section id="skills">
+    <p class="section-label">Teknologi</p>
+    <h2 class="section-title">Tools & Stack<br>Yang Saya Gunakan</h2>
+    <div class="tools-grid fade-up">
+
+      <!-- HTML -->
+      <div class="tool-card">
+        <img class="tool-icon"
+          src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"
+          alt="HTML5" loading="lazy"/>
+        <span class="tool-name">HTML5</span>
+      </div>
+
+      <!-- CSS -->
+      <div class="tool-card">
+        <img class="tool-icon"
+          src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"
+          alt="CSS3" loading="lazy"/>
+        <span class="tool-name">CSS3</span>
+      </div>
+
+      <!-- JavaScript -->
+      <div class="tool-card">
+        <img class="tool-icon"
+          src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+          alt="JavaScript" loading="lazy"/>
+        <span class="tool-name">JavaScript</span>
+      </div>
+
+      <!-- PHP -->
+      <div class="tool-card">
+        <img class="tool-icon"
+          src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg"
+          alt="PHP" loading="lazy"/>
+        <span class="tool-name">PHP</span>
+      </div>
+
+      <!-- Python -->
+      <div class="tool-card">
+        <img class="tool-icon"
+          src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
+          alt="Python" loading="lazy"/>
+        <span class="tool-name">Python</span>
+      </div>
+
+      <!-- MySQL -->
+      <div class="tool-card">
+        <img class="tool-icon"
+          src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg"
+          alt="MySQL" loading="lazy"/>
+        <span class="tool-name">MySQL</span>
+      </div>
+
+      <!-- ✏️ Tambah tool baru: duplikat blok <div class="tool-card"> di atas -->
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PROJECTS
+  ============================================================ -->
+  <section id="projects">
+    <p class="section-label">Portfolio</p>
+    <h2 class="section-title">Project Saya</h2>
+    <div class="projects-grid fade-up">
+
+      <!-- ============================================================
+           CONTOH PROJECT CARD (aktifkan / duplikat saat punya project)
+           Caranya: hapus komentar di bawah ini dan isi datanya
+      ============================================================
+
+      <div class="project-card">
+        <span class="project-tag">Web App</span>
+        <h3 class="project-title">Nama Project</h3>
+        <p class="project-desc">
+          Deskripsi singkat project kamu. Jelaskan apa yang dibuat,
+          teknologi yang digunakan, dan masalah yang diselesaikan.
+        </p>
+        <div class="project-links">
+          <a href="#">Live Demo →</a>
+          <a href="#">GitHub →</a>
+        </div>
+      </div>
+
+      -->
+
+      <!-- Tampilan saat belum ada project -->
+      <div class="empty-projects">
+        <div class="icon">🚀</div>
+        <p><strong>Project akan segera hadir!</strong></p>
+        <p>Saat ini sedang dalam pengerjaan. Pantau terus!</p>
+        <br>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       COMMENTS & SARAN
+  ============================================================ -->
+  <section id="comments">
+    <p class="section-label">Feedback</p>
+    <h2 class="section-title" style="text-align:center;">Komentar &amp; Saran</h2>
+
+    <!-- Form -->
+    <div class="comment-form fade-up">
+      <div class="form-row">
+        <div class="form-group">
+          <label for="c-name">Nama</label>
+          <input type="text" id="c-name" placeholder="Nama kamu"/>
+        </div>
+        <div class="form-group">
+          <label for="c-type">Jenis Pesan</label>
+          <select id="c-type">
+            <option value="komentar">💬 Komentar</option>
+            <option value="saran">💡 Saran</option>
+            <option value="apresiasi">🙌 Apresiasi</option>
+            <option value="kolaborasi">🤝 Ajakan Kolaborasi</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group full">
+          <label for="c-msg">Pesan</label>
+          <textarea id="c-msg" placeholder="Tulis komentar atau saran kamu di sini..."></textarea>
+        </div>
+      </div>
+      <div class="form-submit">
+        <button class="btn btn-primary" onclick="submitComment()">Kirim Pesan ✉️</button>
+      </div>
+    </div>
+
+    <!-- Daftar Komentar -->
+    <div class="comments-list" id="comments-list">
+      <div class="no-comments" id="no-comments-msg">
+        Belum ada komentar. Jadilah yang pertama! 👋
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CONTACT
+  ============================================================ -->
+  <section id="contact">
+    <p class="section-label">Kontak</p>
+    <h2 class="section-title">Mari Terhubung!</h2>
+    <p class="contact-desc">
+      Punya project menarik, ingin berkolaborasi, atau sekadar mau ngobrol?
+      Jangan ragu untuk menghubungi saya melalui platform berikut.
+    </p>
+
+    <div class="contact-links">
+
+      <!-- ✏️ Ganti URL Instagram: ubah "username_ig" -->
+      <a class="contact-btn ig"
+         href="https://www.instagram.com/ryanhinta_?igsh=ajhxMGF4dnM0ejg="
+         target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+        </svg>
+        Instagram
+      </a>
+
+      <!-- ✏️ Ganti URL GitHub: ubah "username_github" -->
+      <a class="contact-btn gh"
+         href="https://github.com/ryanhinta"
+         target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+        </svg>
+        GitHub
+      </a>
+
+      <!-- ✏️ Ganti URL Facebook: ubah "username_fb" -->
+      <a class="contact-btn fb"
+         href="https://www.facebook.com/share/1Ymi38AErG/"
+         target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+        </svg>
+        Facebook
+      </a>
+
+      <!-- ✏️ Ganti nomor WhatsApp: ubah "628xxxxxxxxxx" (format internasional, tanpa +) -->
+      <a class="contact-btn wa"
+         href="https://wa.me/628xxxxxxxxxx?text=Halo,%20saya%20tertarik%20untuk%20berkolaborasi!"
+         target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+        WhatsApp
+      </a>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer>
+    <!-- ✏️ Ganti nama di sini -->
+    <p>Dibuat dengan ClaudeAI oleh <span>Ryan hinta</span> · <span id="year"></span></p>
+    <p style="margin-top:6px; font-size:0.8rem; color: rgba(136,136,170,0.5);">
+      Fullstack Developer · Gorontalo, Indonesia
+    </p>
+  </footer>
+
+  <!-- ============================================================
+       JAVASCRIPT
+  ============================================================ -->
+  <script>
+    /* ---- Tahun otomatis di footer ---- */
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    /* ---- Hamburger Menu ---- */
+    const toggle   = document.getElementById('nav-toggle');
+    const navLinks = document.getElementById('nav-links');
+
+    toggle.addEventListener('click', () => {
+      toggle.classList.toggle('open');
+      navLinks.classList.toggle('open');
+      document.body.style.overflow = navLinks.classList.contains('open') ? 'hidden' : '';
+    });
+
+    // Tutup menu saat klik salah satu link
+    document.querySelectorAll('.nav-item').forEach(link => {
+      link.addEventListener('click', () => {
+        toggle.classList.remove('open');
+        navLinks.classList.remove('open');
+        document.body.style.overflow = '';
+      });
+    });
+
+    /* ---- Animasi fade-up saat scroll ---- */
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) { e.target.classList.add('visible'); }
+      });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+    /* ---- Sistem Komentar (localStorage) ---- */
+    const STORAGE_KEY = 'portfolio_comments';
+
+    function loadComments() {
+      return JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+    }
+    function saveComments(data) {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+    }
+    function renderComments() {
+      const list = document.getElementById('comments-list');
+      const noMsg = document.getElementById('no-comments-msg');
+      const comments = loadComments();
+      // Hapus entri lama (kecuali pesan "belum ada komentar")
+      Array.from(list.children).forEach(c => {
+        if (c.id !== 'no-comments-msg') c.remove();
+      });
+      if (comments.length === 0) {
+        noMsg.style.display = 'block'; return;
+      }
+      noMsg.style.display = 'none';
+      comments.slice().reverse().forEach(c => {
+        const div = document.createElement('div');
+        div.className = 'comment-item';
+        const initial = c.name.charAt(0).toUpperCase();
+        const typeMap = {
+          komentar: '💬 Komentar',
+          saran: '💡 Saran',
+          apresiasi: '🙌 Apresiasi',
+          kolaborasi: '🤝 Kolaborasi'
+        };
+        div.innerHTML = `
+          <div class="comment-header">
+            <div class="comment-avatar">${initial}</div>
+            <div class="comment-meta">
+              <div class="name">${escHtml(c.name)}</div>
+              <div class="date">${c.date}</div>
+            </div>
+            <span class="comment-type-badge">${typeMap[c.type] || c.type}</span>
+          </div>
+          <div class="comment-body">${escHtml(c.message)}</div>
+        `;
+        list.appendChild(div);
+      });
+    }
+    function escHtml(str) {
+      return str.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+    }
+    function submitComment() {
+      const name    = document.getElementById('c-name').value.trim();
+      const type    = document.getElementById('c-type').value;
+      const message = document.getElementById('c-msg').value.trim();
+      if (!name || !message) {
+        alert('Harap isi nama dan pesan terlebih dahulu!'); return;
+      }
+      const comments = loadComments();
+      comments.push({
+        name, type, message,
+        date: new Date().toLocaleDateString('id-ID', {
+          day:'numeric', month:'long', year:'numeric',
+          hour:'2-digit', minute:'2-digit'
+        })
+      });
+      saveComments(comments);
+      document.getElementById('c-name').value = '';
+      document.getElementById('c-msg').value = '';
+      renderComments();
+      document.getElementById('comments-list').scrollIntoView({ behavior:'smooth' });
+    }
+
+    /* ---- Inisialisasi komentar saat halaman dimuat ---- */
+    renderComments();
+  </script>
+</body>
+</html>
